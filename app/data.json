@@ -7,9 +7,21 @@
   },
   {
     "albumId": 1,
-    "id": 2,
-    "title": "reprehenderit est deserunt velit ipsam",
-    "url": "./2.jpeg"
+    "id": 3,
+    "title": "officia porro iure quia iusto qui ipsa ut modi",
+    "url": "./3.jpg"
+  },
+  {
+    "albumId": 1,
+    "id": 4,
+    "title": "officia porro iure quia iusto qui ipsa ut modi",
+    "url": "./4.jpg"
+  },
+  {
+    "albumId": 1,
+    "id": 1,
+    "title": "accusamus beatae ad facilis cum similique qui sunt",
+    "url": "./1.jpg"
   },
   {
     "albumId": 1,
@@ -31,9 +43,21 @@
   },
   {
     "albumId": 1,
-    "id": 2,
-    "title": "reprehenderit est deserunt velit ipsam",
-    "url": "./2.jpeg"
+    "id": 3,
+    "title": "officia porro iure quia iusto qui ipsa ut modi",
+    "url": "./3.jpg"
+  },
+  {
+    "albumId": 1,
+    "id": 4,
+    "title": "officia porro iure quia iusto qui ipsa ut modi",
+    "url": "./4.jpg"
+  },
+  {
+    "albumId": 1,
+    "id": 1,
+    "title": "accusamus beatae ad facilis cum similique qui sunt",
+    "url": "./1.jpg"
   },
   {
     "albumId": 1,
@@ -55,9 +79,21 @@
   },
   {
     "albumId": 1,
-    "id": 2,
-    "title": "reprehenderit est deserunt velit ipsam",
-    "url": "./2.jpeg"
+    "id": 3,
+    "title": "officia porro iure quia iusto qui ipsa ut modi",
+    "url": "./3.jpg"
+  },
+  {
+    "albumId": 1,
+    "id": 4,
+    "title": "officia porro iure quia iusto qui ipsa ut modi",
+    "url": "./4.jpg"
+  },
+  {
+    "albumId": 1,
+    "id": 1,
+    "title": "accusamus beatae ad facilis cum similique qui sunt",
+    "url": "./1.jpg"
   },
   {
     "albumId": 1,
@@ -79,12 +115,6 @@
   },
   {
     "albumId": 1,
-    "id": 2,
-    "title": "reprehenderit est deserunt velit ipsam",
-    "url": "./2.jpeg"
-  },
-  {
-    "albumId": 1,
     "id": 3,
     "title": "officia porro iure quia iusto qui ipsa ut modi",
     "url": "./3.jpg"
@@ -101,12 +131,7 @@
     "title": "accusamus beatae ad facilis cum similique qui sunt",
     "url": "./1.jpg"
   },
-  {
-    "albumId": 1,
-    "id": 2,
-    "title": "reprehenderit est deserunt velit ipsam",
-    "url": "./2.jpeg"
-  },
+
   {
     "albumId": 1,
     "id": 3,
@@ -121,16 +146,17 @@
   },
   {
     "albumId": 1,
+    "id": 4,
+    "title": "officia porro iure quia iusto qui ipsa ut modi",
+    "url": "./4.jpg"
+  },
+  {
+    "albumId": 1,
     "id": 1,
     "title": "accusamus beatae ad facilis cum similique qui sunt",
     "url": "./1.jpg"
   },
-  {
-    "albumId": 1,
-    "id": 2,
-    "title": "reprehenderit est deserunt velit ipsam",
-    "url": "./2.jpeg"
-  },
+
   {
     "albumId": 1,
     "id": 3,
@@ -142,26 +168,7 @@
     "id": 4,
     "title": "officia porro iure quia iusto qui ipsa ut modi",
     "url": "./4.jpg"
-  },
-  {
-    "albumId": 1,
-    "id": 1,
-    "title": "accusamus beatae ad facilis cum similique qui sunt",
-    "url": "./1.jpg"
-  },
-  {
-    "albumId": 1,
-    "id": 2,
-    "title": "reprehenderit est deserunt velit ipsam",
-    "url": "./2.jpeg"
-  },
-  {
-    "albumId": 1,
-    "id": 3,
-    "title": "officia porro iure quia iusto qui ipsa ut modi",
-    "url": "./3.jpg"
-  },
-  {
+  },{
     "albumId": 1,
     "id": 4,
     "title": "officia porro iure quia iusto qui ipsa ut modi",
@@ -173,12 +180,7 @@
     "title": "accusamus beatae ad facilis cum similique qui sunt",
     "url": "./1.jpg"
   },
-  {
-    "albumId": 1,
-    "id": 2,
-    "title": "reprehenderit est deserunt velit ipsam",
-    "url": "./2.jpeg"
-  },
+
   {
     "albumId": 1,
     "id": 3,
@@ -191,4 +193,5 @@
     "title": "officia porro iure quia iusto qui ipsa ut modi",
     "url": "./4.jpg"
   }
+  
 ]
