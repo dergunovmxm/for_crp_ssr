@@ -31,12 +31,29 @@ export default function Home() {
   };
   return (
     <main>
-      <div style={styles.container}>
+      <div
+        style={{
+          display: "flex",
+          flexWrap: "wrap",
+          gap: "20px",
+          justifyContent: "center",
+          padding: "72px",
+        }}
+      >
         {data.map((item, index) => {
           return (
             <div key={index}>
               <div style={styles.imgContainer}>
-                <img src={item.url} alt={item.title} style={styles.img} />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={item.url}
+                  alt={item.title}
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                  }}
+                />
               </div>
               <span>{item.title}</span>
             </div>
